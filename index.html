@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trilhas</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header-container">
+    Bem-vindo ao Jogo das Trilhas!
+  </div>
+
+  <!-- Menu lateral + tabuleiro -->
+  <div class="container">
+    <div class="menu">
+      <div class="card">
+        <img src="assets/borboletas.png" alt="Poema">
+        <h3>Poema</h3>
+        <a href="poema.html"><button>INICIAR</button></a>
+      </div>
+      <div class="card">
+        <img src="assets/coroa.png" alt="Conto">
+        <h3>Conto</h3>
+        <a href="conto.html"><button>INICIAR</button></a>
+      </div>
+      <div class="card">
+        <img src="assets/tartarugaelebre.png" alt="Fábula">
+        <h3>Fábula</h3>
+        <a href="fabula.html"><button>INICIAR</button></a>
+      </div>
+    </div>
+
+    <div class="board">
+      <div id="diferente">1</div>
+      <div class="step">2</div>
+      <div class="step">3</div>
+      <div id="diferente">1</div>
+      <div class="step">2</div>
+      <div class="step">3</div>
+      <div id="diferente">1</div>
+      <div class="step">2</div>
+      <div class="step">3</div>
+    </div>
+  </div>
+
+  <!-- Botões de controle -->
+  <div class="navigation">
+    <div class="toggle"><ion-icon name="settings-outline"></ion-icon></div>
+    <ul>
+      <li style="--i:0;"><a href="#" id="btn-lua"><ion-icon name="moon-outline"></ion-icon></a></li>
+      <li style="--i:1;"><a href="#" id="btn-som"><ion-icon name="volume-high-outline"></ion-icon></a></li>
+      <li style="--i:2;"><a href="#">Ɐ</a></li>
+      <li style="--i:3;"><a href="#"><ion-icon name="time-outline"></ion-icon></a></li>
+    </ul>
+  </div>
+
+  <!-- Quiz -->
+  
+
+  <!-- Ionicons -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>

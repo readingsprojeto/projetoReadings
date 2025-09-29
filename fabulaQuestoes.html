@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trilhas - poema</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadQuestion3()">
+  <div class="header-container">
+    Questões
+  </div>
+
+  <br>
+
+  <!-- Botões de controle -->
+  <div class="navigation">
+    <div class="toggle"><ion-icon name="settings-outline"></ion-icon></div>
+    <ul>
+      <li style="--i:0;"><a href="#" id="btn-lua"><ion-icon name="moon-outline"></ion-icon></a></li>
+      <li style="--i:1;"><a href="#" id="btn-som"><ion-icon name="volume-high-outline"></ion-icon></a></li>
+      <li style="--i:2;"><a href="#">Ɐ</a></li>
+      <li style="--i:3;"><a href="#"><ion-icon name="time-outline"></ion-icon></a></li>
+    </ul>
+  </div>
+
+  
+  <button id="botaoFixo">
+    <ion-icon name="document-text-outline"></ion-icon>
+  </button>
+
+  <div id="overlay"></div>
+
+  <div id="caixaConteudo">
+    <button id="fechar">X</button>
+
+    <div>
+
+        <h2>Fábula | A TARTARUGA E A LEBRE</h2>
+        <br>
+
+        <p>Num bonito dia de sol a lebre encontrou a tartaruga e ridicularizou o seu passo lento e miudinho.</p>
+
+
+        <p><b>Tartaruga:</b> "Muito bem. Apesar de seres tão veloz como o vento, vou ganhar-te numa corrida." — respondeu sorrindo.</p>
+
+
+        <p>A lebre, pensando que tal era impossível, aceitou o desafio.</p>
+
+
+        <p>Resolveram entre elas que a raposa escolheria o percurso e seria o árbitro da corrida. No dia combinado, encontraram-se e partiram juntas.</p>
+
+
+        <p>A tartaruga começou a andar no seu passo lento e miudinho, nunca parando pelo caminho, direto até à meta.</p>
+
+
+        <p>A lebre largou veloz, mas algum tempo depois deitou-se à beira do caminho e adormeceu, pois achou que a tartaruga nunca a venceria. Quando acordou, começou a correr o mais rápido que podia. Mas já era tarde…</p>
+
+
+        <p>Quando chegou à meta, verificou que a tartaruga tinha ganho a aposta e que já estava a descansar confortavelmente.</p>
+
+
+        <br>
+        <p><b>Moral da história:</b> Devagar mas com persistência completará todas as tarefas.</p>
+
+
+        <br>
+        <p>Fonte: obichinhodosaber.com (La Fontaine)</p>
+      
+    </div>
+
+  </div>
+
+  <!-- quiz -->
+  <div class="quiz-container">
+    <div class="quiz-header">
+        <div class="progress-bar">
+            <div class="progress" id="progress"></div>
+        </div>
+        <div class="question" id="question">Questão será exibida aqui</div>
+    </div>
+    <div class="options" id="options"></div>
+    <div id="explicacao"></div>
+    <button id="nextBtn" onclick="nextQuestion3()" disabled>Próxima</button>
+  </div>
+
+  <br>
+
+  <!-- Ionicons -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
